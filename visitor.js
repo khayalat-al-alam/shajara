@@ -1,4 +1,4 @@
-import * as api from './api.js';
+import * as api from './api-visitor.js';
 import { BASE_COUNT } from './config.js';
 
 const $ = (s) => document.querySelector(s);
