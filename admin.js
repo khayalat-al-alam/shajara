@@ -98,7 +98,7 @@ async function loadSettings() {
 function showPanel() {
   $('#login').hidden = true;
   $('#panel').hidden = false;
-  const base = location.href.replace(/admin\.html.*$/, '');
+  const base = location.href.split('?')[0].split('#')[0].replace(/[^/]*$/, '');
   $('#shareLink').value = base;
   loadMessages();
   loadSettings();
