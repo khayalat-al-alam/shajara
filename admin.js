@@ -1,4 +1,4 @@
-import * as api from './api.js';
+import * as api from './p-x7k2q9.js';
 
 const $ = (s) => document.querySelector(s);
 
